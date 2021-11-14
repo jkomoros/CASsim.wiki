@@ -14,13 +14,13 @@ The harness renders additional UI, for example controls to vary the inputs to th
 {
   "seed": "abc",
   "size": [350, 400],
-  "simulator": "schelling-org",
   "numRuns": 10,
   "colors": {
     "primary": "#CCFF00",
     "secondary": "rgba(255,200,100,0.1)"
-  }
-  "simulatorOptions": {
+  },
+  "sim": "schelling-org",
+  "simOptions": {
     //Simulator specific options
   }
 }
