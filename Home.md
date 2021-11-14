@@ -20,7 +20,7 @@ The harness renders additional UI, for example controls to vary the inputs to th
   "name": "First configuration",
   "seed": "abc",
   "size": [350, 400],
-  "n": 10,
+  "runs": 10,
   "colors": {
     "primary": "#CCFF00",
     "secondary": "rgba(255,200,100,0.1)",
@@ -49,14 +49,14 @@ The `simOptions` for `schelling-org` look like:
   },
   "collaborators": {
     "seed": 345,
-    "n": 8,
+    "count": 8,
   },
   "projects": {
     "seed": "abcd",
-    "n": 4,
+    "count": 4,
     "averageValue": 0.5,
     "averageError": 0.25,
-    //if value is less than n, it will be expanded to n slots. averageValue and averageError will be used to create any null slots
+    //if value is less than count, it will be expanded to n slots. averageValue and averageError will be used to create any null slots
     "individuals": [
       null,
       null,
