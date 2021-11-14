@@ -16,6 +16,10 @@ The harness renders additional UI, for example controls to vary the inputs to th
   "size": [350, 400],
   "simulator": "schelling-org",
   "numRuns": 10,
+  "colors": {
+    "primary": "#CCFF00",
+    "secondary": "rgba(255,200,100,0.1)"
+  }
   "simulatorOptions": {
     //Simulator specific options
   }
@@ -28,3 +32,5 @@ The first simulator type is `schelling-org`. It renders orange boxes for options
 ## Renderers
 
 The renderers should be factored nicely to make common things (like webs of individuals with some state) easy to render.
+
+The harness also creates css-variables with certain colors, e.g. `--primary-color` and `--secondary-color`
