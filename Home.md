@@ -17,7 +17,8 @@ The harness renders additional UI, for example controls to vary the inputs to th
 ```
 [
 {
-  "name": "First configuration",
+  "name": "short-name",
+  "description": "Human readable description",
   "seed": "abc",
   "size": [350, 400],
   "runs": 10,
