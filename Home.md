@@ -21,7 +21,8 @@ The harness renders additional UI, for example controls to vary the inputs to th
   "n": 10,
   "colors": {
     "primary": "#CCFF00",
-    "secondary": "rgba(255,200,100,0.1)"
+    "secondary": "rgba(255,200,100,0.1)",
+    "background": "transparent",
   },
   "sim": "schelling-org",
   "simOptions": {
