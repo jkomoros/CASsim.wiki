@@ -4,7 +4,7 @@ Simulations consist of input parameters, which are fed to a simulation function 
 
 A simulation has a few things it does:
 - A generator function which takes the `simOptions` object, a seedValue, and a runIndex and produces a run. Given the same inputs it should deterministically produce the same resulting run. The harness will call this `n` times to generate n runs. It will generate a seed based on concatenating the overall options object's `seed` with the run number. If the overall options object has an undefined `seed` then it will generate a new seed at the start of every sim based on the current time. The frame output is a plain old javascript object, and its shape will be specific to this simulator.
-- A renderer, which is a custom element that will be provided its frame object via a `frame` property.
+- A renderer, which is a custom element that will be provided its frame object via a `frame` property, and is responsible for rendering the graphics for that frame
 - A frame scorer, which given a frame returns the 'score' of that frame. The score is an array of numbers that should vary between 0 and 1.0 (the specific length of the array is specific to the simulation, but will typically be 1). The score for the final frame is the score for the overall run.
 - An options validator, which is given the simOptions and returns an array of strings describing problems in the configuration, or null or an empty array if the simOptions are valid
 - A frame validator, which given a frame and the simOptions returns an array of strings describing problems in the frame, or null or an empty array if the frame is valid
