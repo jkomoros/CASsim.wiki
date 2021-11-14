@@ -6,7 +6,7 @@ A simulation has a few things it does:
 - A generator function which takes the `simOptions` object, a seedValue, and a runIndex and produces a run. Given the same inputs it should deterministically produce the same resulting run. The harness will call this `n` times to generate n runs. It will generate a seed based on concatenating the overall options object's `seed` with the run number. If the overall options object has an undefined `seed` then it will generate a new seed at the start of every sim based on the current time.
 - A renderer, which is a custom element that will be provided its frame object via a `frame` property.
 - A frame scorer, which given a frame returns the 'score' of that frame. The score is an array of numbers that should vary between 0 and 1.0 (the specific length of the array is specific to the simulation, but will typically be 1). The score for the final frame is the score for the overall run.
-- A success scorer, which takes a run score and decides if it should be considered success, failure, or indeterminate.
+- A success scorer, which takes a run score and decides if it should be considered success, failure, or indeterminate. It does this by returning a number. 0.0 is considered full failure, 1.0 is considered full success, and negative numbers are considered indeterminate. The harness will consider any run that is not 1.0 to be a failure.
 
 The harness renders additional UI, for example controls to vary the inputs to the simulation. It also provides affordances to snapshot runs of the simulation into pngs and gifs, and renders each run in a summary pane with animation controls for it. 
 
