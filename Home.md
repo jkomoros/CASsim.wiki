@@ -10,6 +10,18 @@ A simulation has a few things it does:
 
 The harness renders additional UI, for example controls to vary the inputs to the simulation. It also provides affordances to snapshot runs of the simulation into pngs and gifs, and renders each run in a summary pane with animation controls for it. 
 
+```
+{
+  "seed": "abc",
+  "size": [350, 400],
+  "simulator": "schelling-org",
+  "numRuns": 10,
+  "simulatorOptions": {
+    //Simulator specific options
+  }
+}
+```
+
 ## schelling-org
 The first simulator type is `schelling-org`. It renders orange boxes for options, each with an error bar, and either a web of individuals, each of whom makes a choice, or a flat list of individuals with walls between. The individuals are rendered as emojis.
 
