@@ -57,7 +57,7 @@ The `simOptions` for `schelling-org` look like:
     "averageValue": 0.5,
     "averageError": 0.25,
     //if value is less than n, it will be expanded to n slots. averageValue and averageError will be used to create any null slots
-    "values": [
+    "individuals": [
       null,
       null,
       {
