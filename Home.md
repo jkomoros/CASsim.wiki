@@ -50,6 +50,14 @@ The `simOptions` for `schelling-org` look like:
   "collaborators": {
     "seed": 345,
     "count": 8,
+    //if individuals is less than count it will be expanded to that size, then any null items will be auto-generated
+    "individuals": [
+      null,
+      {
+        //beliefs must be projects.count in length. It is their belief of the value of each. When they decide at the end, they will sample based on that probability distribution.
+        "beliefs": [0.0, 0.1, 1.0, 0.1]
+      }
+    ]
   },
   "projects": {
     "seed": "abcd",
