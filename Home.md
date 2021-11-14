@@ -54,7 +54,7 @@ The `simOptions` for `schelling-org` look like:
     "individuals": [
       null,
       {
-        //beliefs must be projects.count in length. It is their belief of the value of each. When they decide at the end, they will sample based on that probability distribution.
+        //beliefs must be projects.count in length. It is their belief of the value of each. When they decide at the end, they will sample based on that probability distribution. If every belief is the same then ties are broken based on which of the items is marked.
         "beliefs": [0.0, 0.1, 1.0, 0.1]
       }
     ]
