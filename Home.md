@@ -35,16 +35,19 @@ The `simOptions` for `schelling-org` look like:
 ```
 {
   "collaborators": {
+    "seed": 345,
     "n": 8,
     "communication": true,
   },
   "projects": {
+    "seed": "abcd",
     "n": 4,
     "averageValue": 0.5,
     "averageError": 0.25,
   }
 }
 ```
+Collaborators and projects can have a `seed` parameter. If set, then instead of using the global generator seed provided it will use that seed. This is useful for randomizing other things but keeping the initial bit of the projects and collaborators consistent from run to run.
 
 ## Renderers
 
