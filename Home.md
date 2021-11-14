@@ -9,3 +9,10 @@ A simulation has a few things it does:
 - A success scorer, which takes a run score and decides if it should be considered success or not
 
 The harness renders additional UI, for example controls to vary the inputs to the simulation. It also provides affordances to snapshot runs of the simulation into pngs and gifs, and renders each run in a summary pane with animation controls for it. 
+
+## schelling-org
+The first simulator type is `schelling-org`. It renders orange boxes for options, each with an error bar, and either a web of individuals, each of whom makes a choice, or a flat list of individuals with walls between. The individuals are rendered as emojis.
+
+## Renderers
+
+The renderers should be factored nicely to make common things (like webs of individuals with some state) easy to render.
