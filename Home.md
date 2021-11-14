@@ -3,7 +3,7 @@
 Simulations consist of input parameters, which are fed to a simulation function that then splits out an array of runs. Each run is one run of the simulation, and consists of one or more frames. Frames are the individually renderable frames that might plausibly be output in an animation.
 
 A simulation has a few things it does:
-- A generator function which takes the options object and produces a set of runs. Given the same inputs it should deterministically produce the same runs. One of the options is a seed for the random number generator. If the seed is `undefined` the harness will set it to a number derived from the current time.
+- A generator function which takes the options object, a seedValue, and a runIndex and produces a run. Given the same inputs it should deterministically produce the same run. The harness will call this `numRuns` time to generate n runs. It will generate a seed based on concatenating the overall options object's `seed` with the run number. If the overall options object has an undefined `seed` then it will generate a new seed at the start of every sim based on the current time
 - A renderer, which is provided a frame and renders it into the DOM
 - A frame scorer, which given a frame returns the 'score' of that frame. The score is an array of numbers that should vary between 0 and 1.0 (the specific length is specific to the simulation). The score for the final frame is the score for the overall run.
 - A success scorer, which takes a run score and decides if it should be considered success or not
@@ -28,6 +28,13 @@ The harness renders additional UI, for example controls to vary the inputs to th
 
 ## schelling-org
 The first simulator type is `schelling-org`. It renders orange boxes for options, each with an error bar, and either a web of individuals, each of whom makes a choice, or a flat list of individuals with walls between. The individuals are rendered as emojis.
+
+The `simOptions` for `schelling-org` look like:
+```
+{
+  
+}
+```
 
 ## Renderers
 
