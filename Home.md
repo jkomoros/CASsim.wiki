@@ -42,16 +42,29 @@ The first simulator type is `schelling-org`. It renders orange boxes for options
 The `simOptions` for `schelling-org` look like:
 ```
 {
+  //If communication is falsely, no communication is allowed, and its one shot
+  "communication": {
+    "rounds": 10,
+  },
   "collaborators": {
     "seed": 345,
     "n": 8,
-    "communication": true,
   },
   "projects": {
     "seed": "abcd",
     "n": 4,
     "averageValue": 0.5,
     "averageError": 0.25,
+    //if value is less than n, it will be expanded to n slots. averageValue and averageError will be used to create any null slots
+    "values": [
+      null,
+      null,
+      {
+        "value": 0.5,
+        "error": 1.0,
+        "marked": true,
+      }
+    ]
   }
 }
 ```
