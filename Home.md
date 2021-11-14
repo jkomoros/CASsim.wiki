@@ -34,7 +34,15 @@ The first simulator type is `schelling-org`. It renders orange boxes for options
 The `simOptions` for `schelling-org` look like:
 ```
 {
-  
+  "collaborators": {
+    "n": 8,
+    "communication": true,
+  },
+  "projects": {
+    "n": 4,
+    "averageValue": 0.5,
+    "averageError": 0.25,
+  }
 }
 ```
 
