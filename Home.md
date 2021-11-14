@@ -69,7 +69,9 @@ The `simOptions` for `schelling-org` look like:
       null,
       null,
       {
-        "value": 0.5,
+        //1.0 is as wide as it is tall. (that is, the height is in multiples of the width
+        "value": 1.0,
+        //Same unit as value
         "error": 1.0,
         "marked": true,
       }
