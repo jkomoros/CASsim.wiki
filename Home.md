@@ -9,7 +9,7 @@ A simulation has a few things it does:
 - An options validator, which is given the simOptions and returns an array of strings describing problems in the configuration, or null or an empty array if the simOptions are valid
 - A frame validator, which given a frame and the simOptions returns an array of strings describing problems in the frame, or null or an empty array if the frame is valid
 - A success scorer, which takes a run score and decides if it should be considered success, failure, or indeterminate. It does this by returning a number. 0.0 is considered full failure, 1.0 is considered full success, and negative numbers are considered indeterminate. The harness will consider any run that is not 1.0 to be a failure.
-- A `simOptions` config that returns the names, allowed values, and description of each field
+- A `simOptions` config that returns the names, allowed values, and description of each field for use in rendering the GUI to control sim parameters
 
 The harness renders additional UI, for example controls to vary the inputs to the simulation. It also provides affordances to snapshot runs of the simulation into pngs and gifs, and renders each run in a summary pane with animation controls for it. 
 
@@ -56,4 +56,4 @@ The renderers should be factored nicely to make common things (like webs of indi
 
 The harness also creates css-variables with certain colors, e.g. `--primary-color` and `--secondary-color`
 
-The harness also renders out controls that allow changing all options of the `options` object,including `simOptions`. If there is a "seed" property it renders as a dice roll icon.
+The harness also renders out controls that allow changing all options of the `options` object,including `simOptions`. If there is a "seed" property it renders as a dice roll icon. It also allows saving and restoring simulation values (perhaps with some link-encoding)
