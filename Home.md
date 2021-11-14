@@ -44,6 +44,7 @@ The `simOptions` for `schelling-org` look like:
 {
   //If communication is falsely, no communication is allowed, and its one shot
   "communication": {
+    //how many rounds of pairwise communication to allow before requiring every collaborator to choose
     "rounds": 10,
   },
   "collaborators": {
